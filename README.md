@@ -1,11 +1,10 @@
 # Secure-OpenClaw-Deployment-on-AWS-EC2-Using-Docker
 
-![Alt Text](path/to/image.png)
-
+![Alt Text](https://github.com/Naveen15github/Secure-OpenClaw-Deployment-on-AWS-EC2-Using-Docker/blob/0fd0734648d8e1bcac1756be1ee95dd93ecca134/Gemini_Generated_Image_w6xagvw6xagvw6xa.png)
 
 This repository documents how I **deployed my own OpenClaw AI assistant** on an AWS EC2 instance using Docker. I focused on security, isolation, and private access so the bot runs 24/7 safely on my infrastructure. Everything here reflects the steps I personally implemented, tested, and documented.
 
-![Alt Text](path/to/image.png)
+![Alt Text](https://github.com/Naveen15github/Secure-OpenClaw-Deployment-on-AWS-EC2-Using-Docker/blob/0fd0734648d8e1bcac1756be1ee95dd93ecca134/Screenshot%20(446).png)
 
 ---
 
@@ -26,7 +25,7 @@ Before I started the deployment, I made sure I had the following:
 
 ## Phase 1: Virtual Machine Hardening
 
-![Alt Text](path/to/image.png)
+![Alt Text](https://github.com/Naveen15github/Secure-OpenClaw-Deployment-on-AWS-EC2-Using-Docker/blob/0fd0734648d8e1bcac1756be1ee95dd93ecca134/Screenshot%20(440).png)
 
 Security was my first priority. I followed a structured approach to make sure my server was hardened before installing OpenClaw.
 
@@ -236,10 +235,11 @@ http://<TAILSCALE_IP>:18789
 ```bash
 tar -czvf memory_backup_$(date +%F).tar.gz ./openclaw/memory
 ```
-![Alt Text](path/to/image.png)
-![Alt Text](path/to/image.png)
-![Alt Text](path/to/image.png)
-![Alt Text](path/to/image.png)
+![Alt Text](https://github.com/Naveen15github/Secure-OpenClaw-Deployment-on-AWS-EC2-Using-Docker/blob/0fd0734648d8e1bcac1756be1ee95dd93ecca134/Screenshot%20(441).png)
+![Alt Text](https://github.com/Naveen15github/Secure-OpenClaw-Deployment-on-AWS-EC2-Using-Docker/blob/0fd0734648d8e1bcac1756be1ee95dd93ecca134/Screenshot%20(442).png)
+![Alt Text](https://github.com/Naveen15github/Secure-OpenClaw-Deployment-on-AWS-EC2-Using-Docker/blob/0fd0734648d8e1bcac1756be1ee95dd93ecca134/Screenshot%20(443).png)
+![Alt Text](https://github.com/Naveen15github/Secure-OpenClaw-Deployment-on-AWS-EC2-Using-Docker/blob/0fd0734648d8e1bcac1756be1ee95dd93ecca134/Screenshot%20(444).png)
+![Alt Text](https://github.com/Naveen15github/Secure-OpenClaw-Deployment-on-AWS-EC2-Using-Docker/blob/0fd0734648d8e1bcac1756be1ee95dd93ecca134/Screenshot%20(445).png)
 
 4. **Monitor Logs**
 
