@@ -1,6 +1,11 @@
 # Secure-OpenClaw-Deployment-on-AWS-EC2-Using-Docker
 
+![Alt Text](path/to/image.png)
+
+
 This repository documents how I **deployed my own OpenClaw AI assistant** on an AWS EC2 instance using Docker. I focused on security, isolation, and private access so the bot runs 24/7 safely on my infrastructure. Everything here reflects the steps I personally implemented, tested, and documented.
+
+![Alt Text](path/to/image.png)
 
 ---
 
@@ -20,6 +25,8 @@ Before I started the deployment, I made sure I had the following:
 ---
 
 ## Phase 1: Virtual Machine Hardening
+
+![Alt Text](path/to/image.png)
 
 Security was my first priority. I followed a structured approach to make sure my server was hardened before installing OpenClaw.
 
@@ -229,6 +236,10 @@ http://<TAILSCALE_IP>:18789
 ```bash
 tar -czvf memory_backup_$(date +%F).tar.gz ./openclaw/memory
 ```
+![Alt Text](path/to/image.png)
+![Alt Text](path/to/image.png)
+![Alt Text](path/to/image.png)
+![Alt Text](path/to/image.png)
 
 4. **Monitor Logs**
 
